@@ -2,10 +2,10 @@
 Hello I'm Violet French, I'm a mostly self-taught programmer with interests in all things computer science. I'm a student at Wayne State College majoring in Computer Science and minoring in Mathematics and Computer Information Systems.
 
 # My Favorites
-* Programming Language - Java
+* Favorite Programming Language - Java
 * TV Show - The Walking Dead
 * Video Game - Terraria
-* Subject - Programming
+* Subject - Programming & Mathematics
 * Music Genre - Punk
 
 # Skills
