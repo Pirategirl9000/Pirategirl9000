@@ -1,6 +1,11 @@
 # Who am I
 Hello I'm Violet French, I'm a mostly self-taught programmer with interests in all things computer science. I'm a student at Wayne State College majoring in Computer Science and minoring in Mathematics and Computer Information Systems.
 
+# Currently Working On (Not guranteed to be recent)
+* Studying Computational Geometry
+* Trying to Build a 3D Rendering Engine
+* Writing a Paper on the Detrimental Effects of AI Usage in Education
+
 # My Favorites
 * Favorite Programming Language - Java
 * TV Show - The Walking Dead
@@ -22,7 +27,10 @@ Hello I'm Violet French, I'm a mostly self-taught programmer with interests in a
 ![MySQL Badge](https://img.shields.io/badge/MySQL-darkblue?logo=mysql)
 ![PostgreSQL Badge](https://img.shields.io/badge/PostgreSQL-darkblue?logo=postgresql)<br>
 * RESTful Services
-* Mathematics
+* Calculus
+* LaTeX
+* Discrete Mathematics
+* Computational Geometry
 * RDBMS Technology
 * Object Oriented Programming
 * MVC Based Architectures
