@@ -2,9 +2,9 @@
 Hello I'm Violet French, I'm a mostly self-taught programmer with interests in all things computer science. I'm a student at Wayne State College majoring in Computer Science and minoring in Mathematics and Computer Information Systems.
 
 # Currently Working On (Not guranteed to be recent)
-* Studying Computational Geometry
-* Trying to Build a 3D Rendering Engine
 * Writing a Paper on the Detrimental Effects of AI Usage in Education
+* Learning about Operating Systems
+* Studying mathematics
 
 # My Favorites
 * Favorite Programming Language - Java
